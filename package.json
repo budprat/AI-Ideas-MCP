@@ -13,7 +13,7 @@
   "dependencies": {
     "@types/express": "^5.0.5",
     "express": "^5.1.0",
-    "http-proxy-middleware": "^3.0.5",
+    "http-proxy-middleware": "^3.0.11",
     "openai": "^6.7.0",
     "rss-parser": "^3.13.0",
     "xmcp": "^0.3.5",
